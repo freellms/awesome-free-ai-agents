@@ -28,6 +28,7 @@ A hand-picked directory of **free AI agent projects** — autonomous agents, cod
 | <a href="https://github.com/openinterpreter/openinterpreter" target="_blank" rel="noopener">Open Interpreter</a> | Coding agent that runs code locally from natural-language instructions | OpenAI-compatible endpoints, open models |
 | <a href="https://github.com/SWE-agent/SWE-agent" target="_blank" rel="noopener">SWE-agent</a> | Takes a GitHub issue and autonomously fixes it in a sandboxed repo | OpenAI-compatible / LiteLLM providers |
 | <a href="https://github.com/google-gemini/gemini-cli" target="_blank" rel="noopener">Gemini CLI</a> | Open-source terminal AI agent that brings Gemini into your shell | Google Gemini free tier |
+| <a href="https://github.com/Townsvilledh/free-agent" target="_blank" rel="noopener">Lille</a> | Free, open-source (MIT) autonomous AI agent for Android — persistent chats, tasks in a visible browser panel, encrypted backup to your own Google Drive, capped companion wallet (USD 5/tx, USD 20/day) | Free routes built in — no API key to buy |
 
 ### Agent Frameworks (Free to Use)
 
