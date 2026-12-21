@@ -28,6 +28,7 @@ A hand-picked directory of **free AI agent projects** — autonomous agents, cod
 | <a href="https://github.com/openinterpreter/openinterpreter" target="_blank" rel="noopener">Open Interpreter</a> | Coding agent that runs code locally from natural-language instructions | OpenAI-compatible endpoints, open models |
 | <a href="https://github.com/SWE-agent/SWE-agent" target="_blank" rel="noopener">SWE-agent</a> | Takes a GitHub issue and autonomously fixes it in a sandboxed repo | OpenAI-compatible / LiteLLM providers |
 | <a href="https://github.com/google-gemini/gemini-cli" target="_blank" rel="noopener">Gemini CLI</a> | Open-source terminal AI agent that brings Gemini into your shell | Google Gemini free tier |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default. | - |
 
 ### Agent Frameworks (Free to Use)
 
