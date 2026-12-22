@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://freellms.org/providers/" target="_blank" rel="noopener"><strong>🌐 Power your agents with free APIs from freellms.org</strong></a>
+  <a href="https://freellms.org/providers" target="_blank" rel="noopener"><strong>🌐 Power your agents with free APIs from freellms.org</strong></a>
 </p>
 
 ---
@@ -13,7 +13,7 @@
 
 A hand-picked directory of **free AI agent projects** — autonomous agents, coding agents, research agents, and agent frameworks. Every project here runs on free LLM APIs (Groq, Gemini, Mistral, OpenRouter, and more).
 
-> **Get free API keys to power your agents:** <a href="https://freellms.org/providers/" target="_blank" rel="noopener">freellms.org/providers</a>
+> **Get free API keys to power your agents:** <a href="https://freellms.org/providers" target="_blank" rel="noopener">freellms.org/providers</a>
 
 ---
 
@@ -55,7 +55,7 @@ A hand-picked directory of **free AI agent projects** — autonomous agents, cod
 | <a href="https://github.com/cline/cline" target="_blank" rel="noopener">Cline</a> | VS Code autonomous coding agent | All OpenAI-compatible free providers |
 | <a href="https://github.com/anomalyco/opencode" target="_blank" rel="noopener">OpenCode</a> | Open-source terminal coding agent | Many providers, incl. free tiers |
 
-> **Full config snippets for every agent tool:** <a href="https://freellms.org/config/" target="_blank" rel="noopener">freellms.org/config</a> — and ready-to-copy files in <a href="https://github.com/freellms/awesome-freellm-apis/tree/main/code-examples" target="_blank" rel="noopener">awesome-freellm-apis/code-examples</a> (including the <a href="https://github.com/freellms/awesome-freellm-apis/blob/main/code-examples/claude-code.md" target="_blank" rel="noopener">Claude Code guide</a>).
+> **Full config snippets for every agent tool:** <a href="https://freellms.org/config" target="_blank" rel="noopener">freellms.org/config</a> — and ready-to-copy files in <a href="https://github.com/freellms/awesome-freellm-apis/tree/main/code-examples" target="_blank" rel="noopener">awesome-freellm-apis/code-examples</a> (including the <a href="https://github.com/freellms/awesome-freellm-apis/blob/main/code-examples/claude-code.md" target="_blank" rel="noopener">Claude Code guide</a>).
 
 ---
 
@@ -89,7 +89,7 @@ response = client.chat.completions.create(
 
 ### 3. Pick your agent framework
 
-Step-by-step setup for Claude Code, Cursor, Codex, Aider, Cline, and more: <a href="https://freellms.org/config/" target="_blank" rel="noopener">freellms.org/config</a>
+Step-by-step setup for Claude Code, Cursor, Codex, Aider, Cline, and more: <a href="https://freellms.org/config" target="_blank" rel="noopener">freellms.org/config</a>
 
 ---
 
@@ -100,7 +100,7 @@ Step-by-step setup for Claude Code, Cursor, Codex, Aider, Cline, and more: <a hr
 - **Multi-provider** — switch Groq → Gemini → Mistral without code changes
 - **Production-usable** — generous limits for personal agent projects
 
-Browse all free providers, get keys, and copy agent config snippets at <a href="https://freellms.org/providers/" target="_blank" rel="noopener">**freellms.org**</a>.
+Browse all free providers, get keys, and copy agent config snippets at <a href="https://freellms.org/providers" target="_blank" rel="noopener">**freellms.org**</a>.
 
 ---
 
